@@ -10,7 +10,7 @@
 
 - **Name:** **Gus**_~~tavo~~_
 - **Age:** 27
-- **Birthday:** in 3 months
+- **Birthday:** in 2 months
 - **Country:** Brazil
 - **Pronouns:** He/him
 
@@ -49,5 +49,5 @@
     Last update
 </h3>
 <p align="center">
-    <b>Sat, Dec 5, 2026 6:50 AM.</b>
+    <b>Sat, Dec 5, 2026 8:04 PM.</b>
 </p>
